@@ -1,0 +1,35 @@
+name: Folien (Tag) auf GitHub Pages
+
+on:
+  push:
+    tags: ['[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: slides/package-lock.json
+      - name: Build
+        working-directory: slides
+        run: |
+          npm ci
+          npx slidev build --base "/${GITHUB_REPOSITORY#*/}/${GITHUB_REF_NAME}/"
+      - name: Deploy in Unterordner mit Tag-Namen
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: slides/dist
+          destination_dir: ${{ github.ref_name }}
+          keep_files: true

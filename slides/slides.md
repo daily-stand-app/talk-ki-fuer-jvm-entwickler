@@ -8,6 +8,7 @@ colorSchema: light
 aspectRatio: 16/9
 transition: none
 mdc: true
+routerMode: hash
 drawings:
   enabled: false
 layout: cover
@@ -81,4 +82,12 @@ src: ./pages/50-kapitel-4.md
 
 ---
 src: ./pages/60-kapitel-5.md
+---
+
+---
+src: ./pages/90-links.md
+---
+
+---
+src: ./pages/95-danke.md
 ---

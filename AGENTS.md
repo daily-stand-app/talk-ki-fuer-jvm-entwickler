@@ -28,3 +28,11 @@ Slidev-Präsentation (`slides/`) und Demo-App (`demo/`) für den JavaLand-2027-V
 - Slidev ^53, Vue 3. Slidev-Komponenten liegen in `slides/components/`.
 - Nicht committen: `node_modules`, `dist`, `.slidev`, PDFs (siehe `.gitignore`).
 - Commit-Messages mit dem Trailer `Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>`.
+
+## Veröffentlichung (GitHub Pages)
+
+- Pages-Quelle: Branch `gh-pages`, Ordner `/` (einmalig unter Settings → Pages einstellen).
+- `.github/workflows/pages-main.yml`: baut bei jeder Änderung an `slides/` auf `main` und deployt ins Root von `gh-pages`.
+- `.github/workflows/pages-tag.yml`: Tags im Format `yyyy-mm-dd-conference` (z. B. `2027-03-03-javaland`) werden gebaut und in den gleichnamigen Unterordner deployt.
+- Slidev läuft mit `routerMode: hash`, damit Links in Unterordnern ohne 404-Fallback funktionieren. Nicht ändern.
+- Der QR-Code `slides/public/images/qr-folien.svg` zeigt auf `…/2027-03-03-javaland/`; bei anderem Tag-Namen neu erzeugen.
