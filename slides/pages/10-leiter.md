@@ -10,25 +10,24 @@ layout: two-cols-header
 
 ::right::
 
-<div class="pl-6 mt-2">
+<div class="pl-6 mt-4">
 
-Wir steigen **nur so weit hinauf, wie die Messung es verlangt**:
+Wir steigen **nur so weit hinauf, wie die Messung es verlangt.**
 
-| Teil | Stufe |
-|---|---|
-| 1 Format erkennen | Java-Code |
-| 2 Ähnliches finden | Embeddings |
-| 3 Einordnen | Regeln → ML |
-| 4 Text erzeugen | LLM |
-| 5 Schritte planen | Agent |
+<v-clicks>
 
-Kriterien: Qualität · Latenz · Determinismus · Aufwand
+- Format erkennen → Java-Code
+- Ähnliches finden → Embeddings
+- Einordnen → Regeln, dann ML
+- Text erzeugen → LLM
+- Schritte planen → Agent
+
+</v-clicks>
+
+<p class="mt-6 text-sm opacity-70">Kriterien: Qualität · Latenz · Determinismus · Aufwand</p>
 
 </div>
 
 <style>
 .slidev-layout.two-cols-header { grid-template-columns: 1.1fr 1fr; }
-table { font-size: 0.8em; }
-td, th { padding: 0.15rem 0.6rem !important; }
-.slidev-layout.two-cols-header p { font-size: 0.9em; margin: 0.4em 0; }
 </style>
