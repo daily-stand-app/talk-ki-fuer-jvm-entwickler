@@ -11,5 +11,8 @@
     "@slidev/cli": "^53.1.0",
     "@slidev/theme-default": "latest",
     "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@slidev/addon-comark": "^53.7.0"
   }
 }
