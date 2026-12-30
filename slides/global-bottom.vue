@@ -7,7 +7,7 @@ const { currentPage } = useNav()
 <template>
   <footer class="talk-footer">
     <div class="left">Datenwissenschaft und KI für JVM-Entwickler</div>
-    <div class="center">Michal Harakal, Falk Sippach (embarc)</div>
+    <div class="center">Michal Harakal(SKaiNET-developers), Falk Sippach (embarc)</div>
     <div class="right">{{ currentPage }}</div>
   </footer>
 </template>
